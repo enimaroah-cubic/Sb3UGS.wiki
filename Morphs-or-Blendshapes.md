@@ -49,8 +49,10 @@ The naming of meshes and morphs in Blender is even more important to have an eas
 
 Neither Maya nor Blender seemed to be able to import and export custom normals of blend targets. But FbxSDK can import and export them. So you can use Sb3UGS to make backups when they are present and you can restore them.
 
-But bringing custom normals into a Mesh asset for the first time requires to bake shape targets as meshes. The ImportedMesh in the workspace can then be dragged and dropped onto an ImportedMorphKeyframe. See the message in Log for the result. Afterwards you replace the ImportMorphKeyframe like regular.
+But bringing custom normals into a Mesh asset for the first time requires to bake shape targets as meshes. The ImportedMesh in the workspace can then be dragged and dropped onto an ImportedMorphKeyframe. See the message in Log for the result. Afterwards you replace the ImportedMorphKeyframe like regular.
 
 ![CustomNormals in Blendshapes](https://github.com/enimaroah-cubic/Sb3UGS/assets/104311725/b2fdaf7c-0a31-49ae-96dd-4897fc7a8f42)
 
 There is no naming convention for meshes when single keyframes are replaced, but naming meshes as in the example above allows to replace them all together with a single drag 'n drop. See also the comment in the Morph editor.
+
+In your 3d editor make sure to parent the mesh with the morphs to a transform. In Sb3UGS the name of the mesh is taken from its mesh parent, and not from the mesh object. And the replacement of ImportedMorphKeyframes depends on it.
