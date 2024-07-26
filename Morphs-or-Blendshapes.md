@@ -55,4 +55,4 @@ But bringing custom normals into a Mesh asset for the first time requires to bak
 
 There is no naming convention for meshes when single keyframes are replaced, but naming meshes as in the example above allows to replace them all together with a single drag 'n drop. See also the comment in the Morph editor.
 
-In your 3d editor make sure to parent the mesh with the morphs to a transform. In Sb3UGS the name of the mesh is taken from its mesh parent, and not from the mesh object. And the replacement of ImportedMorphKeyframes depends on it.
+In your 3d editor make sure to parent the mesh with the morphs to a transform. In Sb3UGS's FBX imports the name of the mesh is taken from its mesh parent, and not from the mesh object. And the replacement of ImportedMorphKeyframes depends on it.
