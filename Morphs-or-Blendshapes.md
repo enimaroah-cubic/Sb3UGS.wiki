@@ -27,7 +27,7 @@ After pressing "OK" for each morph clip we have the morph group named matu in th
 
 Mesh and its morphs are copied.
 
-If the mesh needs to be replaced again, all the morphs are cleared, because the vertex indices could have been changed and then all morphs would become invalid. Clearing the morphs keeps the morph clip indices valid when the morphs get replaced afterwards. The morph indices are used in MonoBehaviours instead of their names. In case of index changes the MonoBehaviours would need to be adapted.
+If the mesh needs to be replaced again, all the morphs are cleared, because the vertex indices could have been changed and then all morphs would become invalid. Clearing the morphs keeps the morph clip indices valid when the morphs get replaced afterwards. The morph channel indices are used in MonoBehaviours instead of their names. In case of index changes the MonoBehaviours would need to be adapted.
 ### Exchange of Morphs
 
 The example imported in Maya looks like this:
