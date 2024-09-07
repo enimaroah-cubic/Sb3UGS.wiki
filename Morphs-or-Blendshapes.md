@@ -45,6 +45,12 @@ The naming of meshes and morphs in Blender is even more important to have an eas
 
 ![Wiki_-_morphs_-_07_-_in-between_blendshapes_exported_with_Blender](https://user-images.githubusercontent.com/104311725/167837260-a3b04fee-7d62-4753-acf2-c02ed3f0ec77.png)
 
+### Regular normals in Blendshapes
+
+Like in the Mesh editor the same dialog allows to compute normals for blendshapes with soft or hard edges depending on the threshold. Adjacent meshes are considered as well. The corresponding morph channels have to be checked before the computation.
+
+![Sb3UGS-NormalsAndTangents_in_Blendshapes_with_Preview](https://github.com/user-attachments/assets/cc0f5ed2-3649-43fe-b742-2c0a51eca887)
+
 ### Custom normals in Blendshapes
 
 Neither Maya nor Blender seemed to be able to import and export custom normals of blend targets. But FbxSDK can import and export them. So you can use Sb3UGS to make backups when they are present and you can restore them.
