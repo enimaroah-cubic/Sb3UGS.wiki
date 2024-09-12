@@ -51,6 +51,14 @@ Like in the Mesh editor the same dialog allows to compute normals for blendshape
 
 ![Sb3UGS-NormalsAndTangents_in_Blendshapes_with_Preview](https://github.com/user-attachments/assets/cc0f5ed2-3649-43fe-b742-2c0a51eca887)
 
+The computation can also be used for several channels at once. When the morph clip is selected all its checked channels are considered. Adjacent meshes need to have the same channel names for corresponding channels.
+
+![MorphChannelNormals - 01](https://github.com/user-attachments/assets/2547bdd0-1159-4360-bf2a-ef4651b8d0a8)
+
+When channel names are not matching, the corresponding single channel needs to be checked. But this allows only compute one channel.
+
+![MorphChannelNormals - 02](https://github.com/user-attachments/assets/815dc52b-81b4-44ed-8377-2e003371fb12)
+
 ### Custom normals in Blendshapes
 
 Neither Maya nor Blender seemed to be able to import and export custom normals of blend targets. But FbxSDK can import and export them. So you can use Sb3UGS to make backups when they are present and you can restore them.
