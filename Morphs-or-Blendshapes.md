@@ -55,7 +55,7 @@ The computation can also be used for several channels at once. When the morph cl
 
 ![MorphChannelNormals - 01](https://github.com/user-attachments/assets/2547bdd0-1159-4360-bf2a-ef4651b8d0a8)
 
-When channel names are not matching, the corresponding single channel needs to be checked. But this allows only compute one channel.
+When channel names are not matching, the corresponding single channel needs to be checked. But this allows to compute one channel only.
 
 ![MorphChannelNormals - 02](https://github.com/user-attachments/assets/815dc52b-81b4-44ed-8377-2e003371fb12)
 
