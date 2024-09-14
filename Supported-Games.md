@@ -1,5 +1,6 @@
 ### Latest supported titles are Unity3d based
 
+    Summer Vacation Scramble
     Honey Come
     Room Girl
     Koikatsu Sunshine
