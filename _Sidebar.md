@@ -41,3 +41,5 @@
 **[[AssetBundle Compression]]**
 
 **[External materials and textures](https://github.com/enimaroah-cubic/Sb3UGS/wiki/Small-excursion-about-external-materials-and-textures)**
+
+**[Baking a Diffuse Map without having the original Mesh](https://github.com/enimaroah/SB3Utility/wiki/Baking-a-Diffuse-Map-without-having-the-original-Mesh)**
