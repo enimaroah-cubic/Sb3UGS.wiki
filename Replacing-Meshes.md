@@ -35,5 +35,7 @@ This operation can not be reverted afterwards in the workspace. But you can crea
 
 ![image](https://github.com/user-attachments/assets/3f7f65b2-d75f-4d50-a9e3-144256354409)
 
+Creating normals in the Mesh editor considers **adjacent meshes** where "adjacent" means the vertices with a distance closer than the (positive) threshold.
+
 ### Double Replacement
 The destination mesh can have more vertices than supported from the game **temporarily before saving the file**. The **Copy Nearest** and **Copy in Order** options can make use of these vertices. A mesh can be skinned that way. The first replacement brings a skinned high poly version into the file. The second replacement uses the skin weights for a low poly version which comes unskinned.
