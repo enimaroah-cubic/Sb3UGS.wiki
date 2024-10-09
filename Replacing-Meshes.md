@@ -37,5 +37,7 @@ This operation can not be reverted afterwards in the workspace. But you can crea
 
 Creating normals in the Mesh editor considers **adjacent meshes** where "adjacent" means the vertices with a distance closer than the (positive) threshold.
 
+See also [Normals in Blendshapes](https://github.com/enimaroah-cubic/Sb3UGS/wiki/Morphs-or-Blendshapes#regular-normals-in-blendshapes)
+
 ### Double Replacement
 The destination mesh can have more vertices than supported from the game **temporarily before saving the file**. The **Copy Nearest** and **Copy in Order** options can make use of these vertices. A mesh can be skinned that way. The first replacement brings a skinned high poly version into the file. The second replacement uses the skin weights for a low poly version which comes unskinned.
