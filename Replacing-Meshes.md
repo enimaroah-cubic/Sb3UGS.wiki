@@ -25,5 +25,15 @@ The imported mesh may not contain normals, tangents or bone weights (MQO files).
 
 The bottom option **Nearest** either limits the search for nearest vertices to the destination submesh or expands the search to all submeshes. The latter can be very slow and unnecessary, if the imported submesh and its destination submesh are very close to each other and cover the same or nearly the same space in 3d.
 
+### Normals
+
+Imported meshes bring their normals except in MQO format or if you explicitly exclude them from export in your 3d editor. Sb3UGS will let FBXSdk create them (tangents as well). And afterwards you can have Sb3UGS average them (soft edges). This averaging might not always be wanted and you can switch it off:
+
+![image](https://github.com/user-attachments/assets/75c498e6-16b4-4aec-a821-17cb36f3f317)
+
+This operation can not be reverted afterwards in the workspace. But you can create every mesh's normals and tangents in the Mesh editor.
+
+![image](https://github.com/user-attachments/assets/3f7f65b2-d75f-4d50-a9e3-144256354409)
+
 ### Double Replacement
 The destination mesh can have more vertices than supported from the game **temporarily before saving the file**. The **Copy Nearest** and **Copy in Order** options can make use of these vertices. A mesh can be skinned that way. The first replacement brings a skinned high poly version into the file. The second replacement uses the skin weights for a low poly version which comes unskinned.
