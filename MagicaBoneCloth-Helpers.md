@@ -41,7 +41,7 @@ MBC MB at the root of the hierarchy
 
 
 
-MBCs are handled like all other MBs in Sb3UGS. Copying is drag 'n drop, even inside the same hierarchy. Since there are different configurations (single root, single root with mover, etc) you want to copy the best match for your situation. In case of movers, copy both MBCs into your hierarchy's strand. The computations in Sb3UGS consider those movers.
+MBCs are handled like all other MBs in Sb3UGS. Copying is drag 'n drop, even inside the same hierarchy ([Editing MonoBehaviours](https://github.com/enimaroah-cubic/Sb3UGS/wiki/Some-use-cases#editing-monobehaviours)). Since there are different configurations (single root, single root with mover, etc) you want to copy the best match for your situation. In case of movers, copy both MBCs into your hierarchy's strand. The computations in Sb3UGS consider those movers.
 
 The workflow:
 1. edit the root(s) first
