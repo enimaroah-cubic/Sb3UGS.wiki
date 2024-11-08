@@ -37,3 +37,7 @@ So we would like to copy the animation track of the left toes to get the same ro
 The extra joint was created from a copy of the toes joint and then translated. And this had to be done here again for correction.
 
 ![AnimationTrack editor functions - Translate](https://github.com/user-attachments/assets/19cc3d1e-aac8-4797-b8ae-e757afb3e0ab)
+
+Also possible with the same result would be to delete the two curves, or even all three which would delete the translation component. All those actions would result in the same animation.
+
+![image](https://github.com/user-attachments/assets/c066d1ae-89de-4485-9d96-26d40addcd59)
