@@ -17,3 +17,23 @@ At the bottom of the image at the top the Controller button is shown. It opens t
 Back to the first editor. After editing animations in a 3d editor, dragging the ImportedAnimation from the workspace onto a target AnimationClip shows the following dialog for replacement.
 
 ![wiki - animations - 04](https://user-images.githubusercontent.com/104311725/198285265-4d5a6f40-d597-4cc7-8fa3-2e040330dc1b.png)
+
+### Editing track curves within Sb3UGS
+
+The following editing functions were made for mass editing. Corresponding curves in all selected AnimationClips are modified at once. The curves can be scaled at median level, translated or deleted. Deleting one axis uses the value from its transform, because in Unity animation tracks always have all curves of a component. The component can be missing. So when all axis are deleted the component gets deleted.
+
+![AnimationTrack editor functions - Scale](https://github.com/user-attachments/assets/6d22a935-199e-4e3d-9bd5-d1fa8c6fc08a)
+
+Note the script statements in Script window. Those could also be used for the script version of Sb3UGS. If these editing function are sufficient, a script could be written and deployed so that every installation could be patched without need to transport any animation.
+
+In the following example the body got an extra joint for the big toe on the left side. And so it doesn't get animated.
+
+![AnimationTrack editor functions - Create 01](https://github.com/user-attachments/assets/577c1b87-5281-45d4-855c-7b2240f10802)
+
+So we would like to copy the animation track of the left toes to get the same rotation. The translation comes along while copying and needs to be corrected afterwards.
+
+![AnimationTrack editor functions - Create 02](https://github.com/user-attachments/assets/88d654c7-45a1-47d9-acaf-dbd0b7ff042b)
+
+The extra joint was created from a copy of the toes joint and then translated. And this had to be done here again for correction.
+
+![AnimationTrack editor functions - Translate](https://github.com/user-attachments/assets/19cc3d1e-aac8-4797-b8ae-e757afb3e0ab)
