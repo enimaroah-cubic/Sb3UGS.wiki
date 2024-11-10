@@ -41,3 +41,5 @@ The extra joint was created from a copy of the toes joint and then translated fo
 Also possible would be to delete the two related curves, or even all three which would delete the translation component. All those actions would result in the same animation.
 
 ![image](https://github.com/user-attachments/assets/c066d1ae-89de-4485-9d96-26d40addcd59)
+
+In all the operations above any parented transform inherits the change of the operation. But if the position of a child transform should not change then pressing the control key persists the position of all childs. E.i. a parent's rotation could be scaled and a child would still look unaffected.
