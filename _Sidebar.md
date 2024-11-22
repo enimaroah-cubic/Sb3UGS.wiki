@@ -8,7 +8,7 @@
 
 **[Painting Eye Lashes in 2d](https://github.com/enimaroah/SB3Utility/wiki/Painting-Eye-Lashes-in-2d)**
 
-**[New Texture choices for HC](https://github.com/enimaroah-cubic/Sb3UGS/wiki/New-texture-choices-for-HC)**  
+**[New Texture choices for HC/SVS](https://github.com/enimaroah-cubic/Sb3UGS/wiki/New-texture-choices-for-HC-and-SVS)**  
 
 **[Create Head Accessories at the right Location](https://github.com/enimaroah-cubic/Sb3UGS/wiki/Create-Head-Accessories-at-the-right-Location-for-HS2)**
 
