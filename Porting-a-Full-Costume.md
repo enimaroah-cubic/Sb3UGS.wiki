@@ -14,7 +14,7 @@ Not all differences in proportions must be adapted at this point. But to reduce 
 The new part of the hierarchy is then moved into the KK hierarchy by drag 'n drop with the middle mouse button.  
 ![04a - moving copied hierarchy and meshes](https://user-images.githubusercontent.com/104311725/234534858-3a048369-007f-41e4-8865-bf5d9bb5b9b4.png)  
 
-2. **Further editing without the HS2 skin begins with welding the meshes - merge each mesh with a small distance**.  
+2. **Further editing without the HS2 skin begins with welding the meshes - merge vertices of each mesh with a small distance**.  
 After that the shape of the body can be nicely followed with the shrinkwrap deformer.  
 ![05 - merge, shrinkwrap, etc](https://user-images.githubusercontent.com/104311725/234534861-a16bb50d-3c6b-43db-a7d8-fe64b06fd9be.png)  
 3. For the skinning we need good template meshes - meshes skinned to the KK skeleton with close vertices to all vertices of the new meshes.  
