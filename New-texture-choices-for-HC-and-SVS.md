@@ -48,6 +48,12 @@ Then delete all other TextAssets in the file and like with the contents AB use "
 ![image](https://github.com/enimaroah-cubic/Sb3UGS/assets/104311725/ab9523e1-2b60-4f26-97ea-8d9b6233e898)
 
 
+### Support for DigitalCraft
+
+Mods made like above are not loaded in DC until their list and contents files are put into an AssetBundleManifest. ABM files are inside the game's abdata folder.
+
+![image](https://github.com/user-attachments/assets/8e37e510-0f34-445b-8fbc-fdbd639ca7ef)
+
 ### A different texture for clothes?
 
 Same thing. This example shows one for the bra category. The texture is handled in the same way as above. Only the list TextAsset and entry are different. So we put co_bra[000_02] TextAsset from 000_00.unity3d into our own list file as above with the edited content. A unique ID, display name and the AB with the texture are different. The texture got the same name in the new file for the new choice.
