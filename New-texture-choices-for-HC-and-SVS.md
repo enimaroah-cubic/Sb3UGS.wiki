@@ -52,7 +52,7 @@ Then delete all other TextAssets in the file and like with the contents AB use "
 
 Mods made like above are not loaded in DC until their list and contents files are put into an AssetBundleManifest. ABM files are inside the game's abdata folder.
 
-![image](https://github.com/user-attachments/assets/8e37e510-0f34-445b-8fbc-fdbd639ca7ef)
+![image](https://github.com/user-attachments/assets/fc49c954-9b27-47b8-8324-58819c7a050f)
 
 ### A different texture for clothes?
 
