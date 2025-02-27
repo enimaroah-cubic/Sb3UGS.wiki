@@ -2,7 +2,7 @@ Welcome to the wiki of Sb3UGS!
 
 ![](https://user-images.githubusercontent.com/104311725/167818411-5b75bea4-55bb-47a6-adb6-ed0a9206598a.png)
 
-The purpose of this "project" is mainly to host the wiki pages on github again. Releases are back here in github https://github.com/enimaroah-cubic/Sb3UGS/releases. Older releases of the tool were published at https://gitea.com/enimaroah/Sb3UGS/releases.
+Sources and binaries are released here on github again - https://github.com/enimaroah-cubic/Sb3UGS/releases. Older releases of the tool were published at https://gitea.com/enimaroah/Sb3UGS/releases.
 
 ### Introduction
 
