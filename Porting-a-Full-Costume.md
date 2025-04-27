@@ -20,7 +20,17 @@ After that the shape of the body can be nicely followed with the shrinkwrap defo
 3. For the skinning we need good template meshes - meshes skinned to the KK skeleton with close vertices to all vertices of the new meshes.  
 ![06 - skinning 01 - import original meshes](https://user-images.githubusercontent.com/104311725/234534865-d9c6d551-74cf-441f-90ed-688d89990429.png)  
 Not all joints of the KK skeleton are used. We select one of the template meshes and then let the following script select all used joints:  
-_**{ string $sel[] = \`ls -sl\`; string $inf[] = \`skinCluster -q -inf $sel[0]\`; select $inf; }**_  
+_**{
+	string $sel[] = \`ls -sl\`;
+	select -cl;
+	int $i;
+	for ($i = 0; $i < size($sel); $i++)
+	{
+		string $inf[] = \`skinCluster -q -inf $sel[$i]\`;
+		select -add $inf;
+	}
+}**_  
+This updated version of the script allows to select multiple meshes for the joint selection.  
 ![07 - skinning 02](https://user-images.githubusercontent.com/104311725/234534869-6f5083b4-9a50-4c72-abbe-1fc0c51b48e3.png)  
 We add select the unskinned meshes and bind the skeleton to them using only the selected joints.  
 ![08 - skinning 03 - bind skeleton](https://user-images.githubusercontent.com/104311725/234534874-fbfefa3b-c3d5-4c90-9ced-d17bb2b0b09b.png)  
