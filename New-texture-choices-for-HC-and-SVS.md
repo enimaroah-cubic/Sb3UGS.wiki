@@ -85,7 +85,7 @@ set categoryNames=!categoryNames!, ao_kokan, mt_nip, mt_underhair
 FOR %%i in (!categoryNames!) do (
 	echo ReportIDConflicts^(categoryName="%%i", unity3dEditors={!unity3Deditors!}^)>>%SCRIPT%
 )
-%SB3UGS% %CD%\%SCRIPT%
+%SB3UGS% "%CD%\%SCRIPT%"
   ```
 </details>
 
