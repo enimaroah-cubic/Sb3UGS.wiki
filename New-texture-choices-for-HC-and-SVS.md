@@ -39,6 +39,55 @@ Open 000_00.unity3d and double click mt_eye[000_00] TextAsset. The list entry fo
 
 We simply overwrite columns Name, MainAB with the new contents file, and EyeTex only if you had renamed the texture. If you did make sure that your texture attributes were like the original before.
 **The ID for a new choice must be UNIQUE for the whole game.** If you use an existing ID by accident the original entry is no longer visible in the selection in game. You would use an existing ID to override an original.
+<details>
+  <summary>For finding ID conflicts you can use this batchfile</summary>
+
+  ```Batchfile
+@echo off & setlocal ENABLEEXTENSIONS & setlocal ENABLEDELAYEDEXPANSION
+REM Installation:
+REM 1. Put this file into the game's abdata\list\characustom folder
+REM 2a. Either create a shortcut in the game's Tools folder to SB3UtilityScript.exe,
+REM 2b. or correct the assignment of SB3UGS in line 16 so that it references the path and filename to SB3UtilityScript.exe.
+REM Execution:
+REM Open a command prompt. Drop this file into the command prompt and hit Enter.
+
+cd /D "%~dp0"
+if %CD:~-12% NEQ \characustom (
+	echo Wrong folder. The script is meant to be used in the game's abdata\list\characustom folder
+	goto :EOF
+)
+
+REM reference to the scripting version of Sb3UGS, e.i. via link
+set SB3UGS=..\..\..\Tools\SB3UtilityScript.lnk
+if not exist %SB3UGS% (
+	echo SB3UtilityScript not found. Edit the script line 16 so that behind the
+	echo equal sign is the path to SB3UtilityScript.exe or a shortcut to it.
+	goto :EOF
+)
+
+set SCRIPT=reportIDconflicts.script
+echo LoadPlugin(PluginDirectory+"UnityPlugin.dll")>%SCRIPT%
+set varIdx=0
+set unity3Deditors=
+for %%i in (???_??*.unity3d) do (
+	echo unityParser!varIdx! = OpenUnity3d^(path="%%i"^)>>%SCRIPT%
+	echo unityEditor!varIdx! = Unity3dEditor^(parser=unityParser!varIdx!^)>>%SCRIPT%
+	echo unityEditor!varIdx!.GetAssetNames^(filter=True^)>>%SCRIPT%
+	if !varIdx! EQU 0 (
+		set unity3Deditors=unityEditor!varIdx!
+	) else (
+		set unity3Deditors=!unity3Deditors!, unityEditor!varIdx!
+	)
+	set /a varIdx=!varIdx! + 1
+)
+set categoryNames=ao_arm, ao_body, ao_face, ao_hair, ao_hand, ao_head, ao_leg, ao_neck, ao_waist, bo_body, bo_hair_b, bo_hair_f, bo_hair_o, bo_hair_s, bo_head, bo_nail, bo_nail_leg, bodypaint_layout, cha_eyeset, cha_sample_f, cha_sample_m, co_bot, co_bra, co_gloves, co_panst, co_shoes, co_shorts, co_socks, co_top, facepaint_layout, mole_layout, mt_body_detail, mt_body_paint, mt_cheek, mt_eye, mt_eye_gradation, mt_eye_hi_up, mt_eye_white, mt_eyebrow, mt_eyelid, mt_eyeline_down, mt_eyeline_up, mt_eyepipil, mt_eyeshadow, mt_face_detail, mt_face_paint, mt_hairgloss, mt_lip, mt_lipline, mt_mole, mt_nose, mt_pattern, mt_ramp, mt_sunburn, preset_eyepipil
+set categoryNames=!categoryNames!, ao_kokan, mt_nip, mt_underhair
+FOR %%i in (!categoryNames!) do (
+	echo ReportIDConflicts^(categoryName="%%i", unity3dEditors={!unity3Deditors!}^)>>%SCRIPT%
+)
+%SB3UGS% %CD%\%SCRIPT%
+  ```
+</details>
 
 Click the first line, shift-click the end of a range. Then press Del to delete the range. This control allows only one range.
 Then delete all other TextAssets in the file and like with the contents AB use "Save As ..." with a name following this pattern {three digits}\_{two digits}\_{your choice}.unity3d:
