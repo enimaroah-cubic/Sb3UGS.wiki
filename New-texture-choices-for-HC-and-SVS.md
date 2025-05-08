@@ -99,7 +99,7 @@ Then delete all other TextAssets in the file and like with the contents AB use "
 
 ### Support for DigitalCraft
 
-Mods made like above are not loaded in DC until their list and contents files are put into an AssetBundleManifest. ABM files are inside the game's abdata folder.
+Mods made like above are not loaded in DC until their list and contents files are put into an AssetBundleManifest. ABM files are inside the game's abdata folder. A script for the creation of such an ABM for all missing mods is [here](https://github.com/enimaroah-cubic/3D-Misc/blob/master/Sb3UGS%20Scripts/Create_ABM_for_Mods.ps1).
 
 ![image](https://github.com/user-attachments/assets/fc49c954-9b27-47b8-8324-58819c7a050f)
 
