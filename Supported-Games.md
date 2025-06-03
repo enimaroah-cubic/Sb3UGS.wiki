@@ -7,8 +7,9 @@
     HoneySelect 2
     AI-Syoujyo
     Emotion Creators
-    Secrossphere
+    Koikatu
     VR Kanojo
+    Secrossphere
     SexyBeach PR
     Harem Mate
 
