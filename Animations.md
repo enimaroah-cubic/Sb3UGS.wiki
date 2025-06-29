@@ -43,3 +43,17 @@ Also possible would be to delete the two related curves, or even all three which
 ![image](https://github.com/user-attachments/assets/c066d1ae-89de-4485-9d96-26d40addcd59)
 
 In all the operations above any parented transform inherits the change of the operation. But if the position of a child transform should not change then pressing the control key persists the position of all childs. E.i. a parent's rotation could be scaled and a child would still look unaffected.
+
+### Animated clothes, accessories, studio items with morphs
+
+Clothes are deformed along with the body. So you can't add an animation so easily. But morphs can be used on top the body's animation. And the latter works for accessories and studio items as well. Hair is almost entirely animated from DynamicBones/MagicaBoneCloth which makes it less interesting to use that principle.
+
+Required is a regular Animator and an AnimatorController with one AnimationClip. If you already have the clothes ready, but in a virtual Animator you can add an Animator asset by drag 'n drop in the root. This converts a virtual into a regular Animator. The deletion of the Animator asset would convert it back into a virtual Animator.
+![image](https://github.com/user-attachments/assets/e5bff0b1-9a2a-4522-82c1-03b386d88236)
+
+
+![image](https://github.com/user-attachments/assets/07e176e3-3e4f-48f9-a9ac-1aa5fa6d9da0)
+
+
+And the mesh needs to have at least one blendshape, before an AnimationClip can be used for changing the morph strength.
+![image](https://github.com/user-attachments/assets/ab53c5ff-f9e7-4f9d-a292-9bd851b3997f)
