@@ -57,3 +57,5 @@ Required is a regular Animator and an AnimatorController with one AnimationClip.
 
 And the mesh needs to have at least one blendshape, before an AnimationClip can be used for changing the morph strength.
 ![image](https://github.com/user-attachments/assets/ab53c5ff-f9e7-4f9d-a292-9bd851b3997f)
+
+In this example the channel has 14 keyframes, which makes it an in-between blendshape. But this is not required. You can have a single keyframe there.
