@@ -19,7 +19,7 @@ In Unity any morphed mesh must be hosted from a SkinnedMeshRenderer, but in this
 
 Although no Morph tabs are visible in the Animator the drag 'n drop will create them during the dragging when it hits the Object Tree. Make sure that the destination SkinnedMeshRenderer is selected before the morph replacement.
 
-![Wiki_-_morphs_-_03_-_morph_replacement](https://user-images.githubusercontent.com/104311725/167836678-dd2f0c24-d454-4af7-b616-c6cb2f6899ee.png)
+![Wiki_-_morphs_-_03_-_morph_replacement](https://github.com/user-attachments/assets/319032a3-e06f-46ca-8fba-5502af81a899)
 
 After pressing "OK" for each morph clip we have the morph group named matu in the Animator.
 
