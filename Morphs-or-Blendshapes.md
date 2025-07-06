@@ -1,6 +1,6 @@
 Morphs or Blendshapes are used for animating vertices of meshes. Most often Illusion used morphs for facial expressions. In Sb3UGS after opening an Animator with meshes which have morphs there is an extra Morph tab with groups of morphs and when you select one of them the Morph editor on the right side allows to edit the structure. Creating or editing the morphs must be done in a 3d editor.
 
-![Wiki_-_morphs_-_01_-_gui](https://user-images.githubusercontent.com/104311725/167836373-65c272b3-c290-4966-89d4-0668f0987288.png)
+![Wiki_-_morphs_-_01_-_gui](https://github.com/user-attachments/assets/b2b1e429-7f0b-4e3a-92fe-253a1ae2479d)
 
 So what's morphed here? The head and the eye lashes are morphed and show a Channel named wink_L. The mesh being morphed is shown in square brackets. Selected in the screenshot is a mesh named P_matuge - the eye lashes. wink_L has two morph frames which indicates that it is a progressive morph aka in-between blendshape. Behind the channel name is shown how many vertices of each submesh are morphed by this channel. (In the workspace on the left side the same mesh was imported and shows both submeshes with the total number of vertices).
 
