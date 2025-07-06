@@ -25,7 +25,7 @@ After pressing "OK" for each morph clip we have the morph group named matu in th
 
 ![Wiki_-_morphs_-_04_-_morph_replacement_result](https://user-images.githubusercontent.com/104311725/167836807-6fcfbbf4-bd96-4728-9dc9-dc113a75e705.png)
 
-Mesh and its morphs are copied. (Old screenshot; the Morph display was updated. See the first screenshot)
+Mesh and its morphs are copied. (Old screenshot; the Morph list was updated. See the first screenshot)
 
 If the mesh needs to be replaced again, all the morphs are cleared, because the vertex indices could have been changed and then all morphs would become invalid. Clearing the morphs keeps the morph clip indices valid when the morphs get replaced afterwards. The morph channel indices are used in MonoBehaviours instead of their names. In case of index changes the MonoBehaviours would need to be adapted.
 ### Exchange of Morphs
