@@ -1,5 +1,6 @@
 ### Latest supported titles are Unity3d based
 
+    Aicomi
     Summer Vacation Scramble
     Honey Come
     Room Girl
