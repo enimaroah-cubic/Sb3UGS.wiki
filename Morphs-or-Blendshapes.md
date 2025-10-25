@@ -2,7 +2,7 @@ Morphs or Blendshapes are used for animating vertices of meshes. Most often Illu
 
 ![Wiki_-_morphs_-_01_-_gui](https://github.com/user-attachments/assets/b2b1e429-7f0b-4e3a-92fe-253a1ae2479d)
 
-So what's morphed here? The head and the eye lashes are morphed and show a Channel named wink_L. The mesh being morphed is shown in square brackets. Selected in the screenshot is a mesh named P_matuge - the eye lashes. wink_L has two morph frames which indicates that it is a progressive morph aka in-between blendshape. Behind the channel name is shown how many vertices of each submesh are morphed by this channel.
+So what's morphed here? The head and the eye lashes are morphed and show a Channel named wink_L. The mesh being morphed is shown in square brackets. Selected in the screenshot is a mesh named P_matuge - the eye lashes. wink_L has two morph frames which indicates that it is a progressive morph aka in-between blendshape. Behind the channel name is shown how many vertices of the whole mesh are morphed by this channel per keyframe.
 
 In the workspace on the left side the same mesh was imported and shows both submeshes with the total number of vertices. Note the indices at the end of all names. Morph clips get extended by the submesh index. Morph keyframes get extended by keyframe index.
 
