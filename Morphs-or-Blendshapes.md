@@ -27,8 +27,6 @@ After pressing "OK" for each morph clip (matu_0 for submesh 0, matu_1 for submes
 
 ![Wiki_-_morphs_-_04_-_morph_replacement_result](https://github.com/user-attachments/assets/330c038f-e725-4488-82b5-33a70e784e02)
 
-Mesh and its morphs are copied.
-
 If the mesh needs to be replaced again, all the morphs are cleared, because the vertex indices could have been changed and then all morphs would become invalid. Clearing the morphs keeps the morph clip indices valid when the morphs get replaced afterwards. The morph channel indices are used in MonoBehaviours instead of their names. In case of index changes the MonoBehaviours would need to be adapted.
 ### Exchange of Morphs
 
