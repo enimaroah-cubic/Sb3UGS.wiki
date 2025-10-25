@@ -23,7 +23,7 @@ Although no Morph tabs are visible in the Animator the drag 'n drop will create 
 
 ![Wiki_-_morphs_-_03_-_morph_replacement](https://github.com/user-attachments/assets/319032a3-e06f-46ca-8fba-5502af81a899)
 
-After pressing "OK" for each morph clip we have the morph group named matu in the Animator.
+After pressing "OK" for each morph clip (matu_0 for submesh 0, matu_1 for submesh 1) we have the morph group named matu (combined for submeshes and keyframes) in the Animator.
 
 ![Wiki_-_morphs_-_04_-_morph_replacement_result](https://github.com/user-attachments/assets/330c038f-e725-4488-82b5-33a70e784e02)
 
