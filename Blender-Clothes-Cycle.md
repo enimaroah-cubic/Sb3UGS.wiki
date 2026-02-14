@@ -2,11 +2,18 @@ We begin the cycle with an import from Sb3UGS. I had exported the original long 
 
 ![Blender_Clothes_Cycle_1](https://user-images.githubusercontent.com/104311725/167834474-728177f0-00b4-499d-a4ed-c8ae1512d396.png)
 
-The skinned mesh shows some **translation** and it has lost its original **Parent Bone**. For fixing the parent bone we need to set the Armature's rotation from 90 to 0.
+The skinned mesh shows some **translation** and it has lost its original **Parent Bone**. For fixing the parent bone we need to set the Armature's rotation from 90 to 0 in Edit Mode.
 
 ![Blender_Clothes_Cycle_2](https://user-images.githubusercontent.com/104311725/167834616-84179e3d-9e5c-45b7-b5fe-a9384b716fcd.png)
 
-Now everything lies flat on the floor. Make the future mesh parent the only active bone, add select the mesh. Make sure that you are in Object Mode when you set the Parent Bone.
+Now everything lies flat on the floor. The parenting itself:
+1. Select the orange Armature node
+2. Switch to Pose Mode
+3. Expand the hierarchy until you see the node you want to have as parent
+4. Note the hierarchy nodes. At first there might be the whole hierarchy selected, every node. In that case select the orange Armature node again, so that all nodes in the hierarchy are no longer selected.
+5. Ctrl-left click the mesh
+6. Ctrl-left click the parent node you want
+7. Move the mouse out of the outliner into the perspective view. Ctrl-P -> Bone
 
 ![Blender_Clothes_Cycle_3](https://user-images.githubusercontent.com/104311725/167834845-847b3768-6c05-41bc-bab9-e144c5816f8f.png)
 
