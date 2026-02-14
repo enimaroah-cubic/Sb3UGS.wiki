@@ -10,7 +10,7 @@ Now everything lies flat on the floor. The parenting itself:
 1. Select the orange Armature node
 2. Switch to Pose Mode
 3. Expand the hierarchy until you see the node you want to have as parent
-4. Note the hierarchy nodes. At first there might be the whole hierarchy selected, every node. In that case select the orange Armature node again, so that all nodes in the hierarchy are no longer selected.
+4. Note the hierarchy nodes. At first there might be the whole hierarchy selected, every node. In that case click the orange Armature node again, so that all nodes in the hierarchy are no longer selected.
 5. Ctrl-left click the mesh
 6. Ctrl-left click the parent node you want
 7. Move the mouse out of the outliner into the perspective view. Ctrl-P -> Bone
