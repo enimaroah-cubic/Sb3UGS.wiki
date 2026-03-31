@@ -1,4 +1,4 @@
-We begin the cycle with an import from Sb3UGS. I had exported the original long KK gloves, and imported the FBX in Blender 2.90.1.
+We begin the cycle with an import of an FBX file from Sb3UGS of original gloves. Imports and exports of FBX in Blender 2.90.1+ should be scaled using reciprocates! This neutral scaling also allows "Use File Scale" to be unchecked in Unity. If the scaling in Blender is left untouched, then you want to use the minimal value for the camera's near clip plane.
 
 ![Blender_Clothes_Cycle_1](https://user-images.githubusercontent.com/104311725/167834474-728177f0-00b4-499d-a4ed-c8ae1512d396.png)
 
