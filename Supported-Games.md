@@ -1,5 +1,6 @@
 ### Latest supported titles are Unity3d based
 
+    AmanatsuLocation_Trial
     Aicomi
     Summer Vacation Scramble
     Honey Come
