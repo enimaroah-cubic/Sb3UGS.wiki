@@ -10,9 +10,9 @@ Sb3UGS is a tool for editing game files of Illusion games ([[Supported games]]).
 
 ![Intro](https://user-images.githubusercontent.com/104311725/167820796-6663c768-2d30-4788-937d-b0b5b419de8a.png)
 
-On the left side are files, usually just shown in one window. For this screenshot I had dragged the Workspace of an imported FBX file below an opened AssetBundle file.
+On the left side are files, usually just shown in one window. For this screenshot, the Workspace of an imported FBX file had been dragged below an AssetBundle file. Files can be opened either from the main menu's File / "Open File" or by dragging from Explorer or similar.
 
-In the middle are editors of different kinds. They open there with a double click on their names in one of the tabs of the file. Then I undocked one editor with the title "co_bot_00 [106]" by dragging its title.
+In the middle are editors of different kinds. They open there with a double click on their names in one of the tabs of the file. By dragging its title, the editor "co_bot_00 [106]" got undocked. Double click the title to get it docked back.
 
 On the far right hand side is the 3d preview for meshes, and images (the selector for that tab is covered in the screenshot).
 At the bottom we have the Log window which shows warnings and errors of all kinds. Only few messages have their own dialog window - most are shown in the Log window. To the right of the Log window is the Script window. All changes in files have a command which could be used in scripts for automated processing.
