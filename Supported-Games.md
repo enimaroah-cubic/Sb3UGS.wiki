@@ -1,9 +1,10 @@
 ### Latest supported titles are Unity3d based
-
+    AmanatsuLocation
     AmanatsuLocation_Trial
     Aicomi
     Summer Vacation Scramble
     Honey Come
+
     Room Girl
     Koikatsu Sunshine
     HoneySelect 2
